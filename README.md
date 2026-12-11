@@ -1,5 +1,16 @@
 # 🌊 Aqua Rivals 2D
 
+<p align="center">
+  <a href="https://github.com/kaishavery1977">
+    <img src="docs/social-preview.png" width="100%" alt="Aqua Rivals 2D — desktop aquarium battle game (Python + Pygame). Click to view Kais Havery on GitHub.">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/kaishavery1977"><b>👤 View all my projects on GitHub (@kaishavery1977)</b></a>
+  &nbsp;·&nbsp; <a href="https://github.com/kaishavery1977?tab=repositories">All repositories</a>
+</p>
+
 <p align="center"><b>A 2-player local-multiplayer aquarium battle game — Python + Pygame.</b></p>
 
 <p align="center">
